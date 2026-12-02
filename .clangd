@@ -1,0 +1,14 @@
+CompileFlags:
+  Add:
+    - -std=c++23
+    - -Iinclude
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+Diagnostics:
+  ClangTidy:
+    Checks: 'file'
+  UnusedIncludes: Strict
+InlayHints:
+  Enabled: true
+---
